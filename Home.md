@@ -13,9 +13,15 @@ Below is the current draft of the text for the updated site
 ## About
 LineageOS for microG is a custom Android ROM which integrates the following components:
 
-- [The LineageOS Android Distribution](https://lineageos.org/) A free and open-source operating system for various devices, based on the Android mobile platform.
-- [microG:](https://microg.org/) A free-as-in-freedom re-implementation of Google’s proprietary Android user space apps and libraries.
-- The [F-Droid App store](https://f-droid.org/) An installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform.
+- [The LineageOS Android Distribution](https://lineageos.org/) 
+    
+    A free and open-source operating system for various devices, based on the Android mobile platform.
+- [microG](https://microg.org/) 
+
+    A free-as-in-freedom re-implementation of Google’s proprietary Android user space apps and libraries.
+- The [F-Droid App store](https://f-droid.org/) 
+
+    An installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform.
 
 ### Project Objectives
 
