@@ -1,4 +1,6 @@
-The LineageOS for MicroG project is not in a position to offer much by way of technical support:
+### User Support
+
+The LineageOS for MicroG project and the currently active maintainers do not have the time or resources to provide 'official' support for users of our ROMs. Fortunately, support and 'self-help' is available from the user community, in particular in the [LineageOS for microG' XDA Forums thread](https://xdaforums.com/t/lineageos-for-microg.3700997/).
 
 - the number of active volunteer maintainers / contributors is very small, and we spend what time we have trying to ensure that the process of making regular builds keeps going. We can generally investigate problems with the build tools, but not with the ROM itself;
 - we don't have access to any devices for testing / debugging
@@ -39,7 +41,6 @@ One area where we know improvements can be made is in showing the progress (or l
 
 Some gradual changes are in hand to address this.
 
-### User Support
+### Where do I report a bug
 
-The project and the currently active maintainers do not have the time or resources to provide 'official' support for users of our ROMs. Fortunately, support and 'self-help' is available from the user community, in particular in the [LineageOS for microG' XDA Forums thread](https://xdaforums.com/t/lineageos-for-microg.3700997/).
-
+![Where fo I eport a bug](https://raw.githubusercontent.com/lineageos4microg/lineageos4microg.github.io/refs/heads/master/images/bug_reporting.svg)
