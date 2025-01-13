@@ -32,6 +32,18 @@ When that change was implemented, we decided to continue with LineageOS for micr
 - don't make builds with microG already installed, and with F-Droid installed and pre-configured to keep microG updated. 
 - still refuse to provide any support - or do so reluctantly - in their irc/discord and reddit support channels for builds with microG installed, because it's 'unofficial'.
 
+**Does my device need to be rooted before installing or using LineageOS for microG?**
+
+No. 
+
+**Will my device be rooted when I have installed microG?**
+
+No.
+
+**Can I root my device after I have installed microG?**
+
+It is possible, but we do not recommend it and we do not provide any help, support, or documentation on the subject. If you feel you must root your device, internet search is your friend 😄  
+
 **Do you use test keys?**
 
 Heck, no! We sign all our builds with our own private keys.
