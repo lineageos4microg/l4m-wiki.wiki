@@ -68,6 +68,8 @@ If builds for any devices fail during a build run, we will try the build again *
 
 When LineageOS stop supporting a device, the last LineageOS for MicroG build will be kept available on [our download server](https://download.lineage.microg.org/)
 
+Some builds for devices which were last supported at version `lineage-18.1` can be found on [the Wayback Machine / Internet Archive](https://web.archive.org/web/20240527093848/https://download.lineage.microg.org/archive/)
+
 ### Project Github repositories
 
 The project has two main public repositories on GitHub:
