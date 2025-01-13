@@ -68,6 +68,14 @@ If builds for any devices fail during a build run, we will try the build again *
 
 When LineageOS stop supporting a device, the last LineageOS for MicroG build will be kept available on [our download server](https://download.lineage.microg.org/)
 
+### Project Github repositories
+
+The project has two main public repositories on GitHub:
+-  [`docker-lineage-cicd`]( https://github.com/lineageos4microg/docker-lineage-cicd)
+ The Docker image used by the project to make the regular builds, along with a [`README.md`](https://github.com/lineageos4microg/docker-lineage-cicd#readme) explaining how it can be used. The Docker images is rebuilt and pushed to [DockerHub](https://hub.docker.com/r/lineageos4microg/docker-lineage-cicd/) automatically when changes are pushed to the `master` branch
+- [`android_vendor_partner_gms`](https://github.com/lineageos4microg/android_vendor_partner_gms)
+The pre-built components from MicroG, along with makefiles for easy integration in the Android build system. The pre-built components are pulled automatically from the MicroG releases.
+
 ### Upstreams
 
 The project has two main 'upstream` projects:
@@ -78,7 +86,6 @@ The project has two main 'upstream` projects:
 Like LineageOS, the project also uses 'TheMuppets` [github](https://github.com/TheMuppets/) and [gitlab](https://gitlab.com/the-muppets) repos as the source for device-specific vendor binary blobs.
 
 The main work of the project is to integrate the upstream components and build them into the ROM images we make available.
-
 
 ## Project Sponsor
 Thanks to [SysEleven](https://www.syseleven.de/en/) who are generously providing the cloud computing resources the project uses to make and publish our builds, and to host this site.
