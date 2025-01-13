@@ -21,16 +21,16 @@ Unfortunately no, like LineageOS it still has some non-free components. See the 
 
 **Which is the current status of microG? Which APIs are already implemented?**
 
-See[ here](https://github.com/microg/android_packages_apps_GmsCore/wiki/Implementation-Status).
+See [here](https://github.com/microg/android_packages_apps_GmsCore/wiki/Implementation-Status).
 
 **Why do we need a custom build of LineageOS to have microG? Can't I install microG on the official LineageOS?**
 
-You _**can**_ install microG on the official LineageOS (since February 2024 when LineageOS [changed their policy on signature spoofing](https://github.com/LineageOS/lineage_wiki/commit/39db54cd996d7c9e33be3d9d82f31da940152fe8) and [changed their code to allow it](https://review.lineageos.org/q/topic:%22microg-eval%22)
+You _**can**_ install microG on the official LineageOS (since February 2024 when LineageOS [changed their policy on signature spoofing](https://github.com/LineageOS/lineage_wiki/commit/39db54cd996d7c9e33be3d9d82f31da940152fe8) and [changed their code to allow it](https://review.lineageos.org/q/topic:%22microg-eval%22))
 
 When that change was implemented, we decided to continue with LineageOS for microG because LineageOS
 - 'support' it only in so far as it is no longer necessary to patch the LOS ROM to install microG
 - don't make builds with microG already installed, and with F-Droid installed and pre-configured to keep microG updated. 
-- still refuse to provide any support for builds with microG installed  in their irc/discord and reddit support channels, because it's 'unofficial`
+- still refuse to provide any support - or do so reluctantly - in their irc/discord and reddit support channels for builds with microG installed, because it's 'unofficial'.
 
 **Do you use test keys?**
 
