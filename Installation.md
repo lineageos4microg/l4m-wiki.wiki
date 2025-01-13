@@ -1,5 +1,3 @@
-# Installing the LineageOS for MicroG ROM
-
 Follow the LineageOS installation instructions for your device, which can be accessed from the [LineageOS Devices wiki pages](https://wiki.lineageos.org/devices/). If the LineageOS installation instructions require or refer to any `.img` files, these images can be obtained by unzipping the `-images.zip` file mentioned in the previous section.
 
 ## 'Clean' and 'dirty' flashing
