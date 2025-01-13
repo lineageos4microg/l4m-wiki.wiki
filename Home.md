@@ -28,13 +28,12 @@ A secondary objective is to make our main build tool available for other project
 
 ### Project deliverables
 
-1. The device-specific ROM `zip` files, for manual and OTA installation
+1. The device-specific ROM `zip` files, for manual and OTA installation: made available in sub-directories on [the download server](https://download.lineage.microg.org/)
 2. Other device-specific `zip` and `.img` files that are needed for installing or updating the ROM zip file (e.g. `boot.img`,  `recovery.img`).
-3. The Docker image used to make the builds, including the (limited) documentation in the `README.md`.
-
-The ROM zips and other device-specific files are made available in sub-directories on [the download server](https://download.lineage.microg.org/).
-
-The Docker image is pushed to [DockerHub](https://hub.docker.com/r/lineageos4microg/docker-lineage-cicd/).
+3. The Docker image used to make the builds: made available on [DockerHub](https://hub.docker.com/r/lineageos4microg/docker-lineage-cicd/)
+4. Documentation
+    - The [main project wiki](https://github.com/lineageos4microg/l4m-wiki/wiki)
+    - The Docker image [`README.md`](https://github.com/lineageos4microg/docker-lineage-cicd#) and [wiki](https://github.com/lineageos4microg/docker-lineage-cicd/wiki) 
 
 ### Upstreams
 
