@@ -35,3 +35,28 @@ So there is no easy way to fix a boot loop, without losing you user-installed ap
 - ***try*** installing an earlier working build (you may also have to flash an earlier recovery, as recovery will usually not install a ROM that it older than the recovery). This ***may*** work, but probably won't:
 - try flashing the latest LineageOS build from `https://download.lineageos.org/devices/<your-device-name>/builds`. You won't have a fully-working installation of LineageOS for microG, but you may be able to backup your user-installed apps and data.
 
+## Migration from LineageOS
+(Note that the information in this section may be out of date or incorrect)
+
+### Clean install (wipe data and installed apps)
+
+If you don't care about losing your current data just reboot into recovery, wipe System, Data, Cache and Dalvik and, without rebooting, install LineageOS for microG.
+
+### Dirty install (keep data and installed apps)
+
+Our ROM and LineageOS use different signing keys, so you can't directly flash our ROM on top of the official LineageOS while keeping your data; however, the procedure needed to migrate from the official LineageOS is very simple.
+
+Firstly, make sure the ZIP you want to install is newer than the current installed ROM, if it is not, wait for the next build.
+
+If you have installed unofficial builds of
+- F-Droid or F-Droid Privileged Extension
+- microG's apps (GmsCore, GsfProxy, FakeStore and mapsv1 API)
+
+you have to uninstall them before the ROM migration. 
+
+If you have installed a GApps  package, you must uninstall tehm too
+
+Then, depending on your recovery type, two methods apply:
+
+1. Lineage recovery: Flash the LineageOS for microG ZIP and confirm flash despite signature mismatch.
+2. TWRP recovery: Download and flash [the migration ZIP](https://download.lineage.microg.org/extra) and, without rebooting, flash the LineageOS for microG ZIP.
