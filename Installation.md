@@ -54,9 +54,19 @@ If you have installed unofficial builds of
 
 you have to uninstall them before the ROM migration. 
 
-If you have installed a GApps  package, you must uninstall tehm too
+If you have installed a GApps  package, you must uninstall them too.
 
 Then, depending on your recovery type, two methods apply:
 
 1. Lineage recovery: Flash the LineageOS for microG ZIP and confirm flash despite signature mismatch.
 2. TWRP recovery: Download and flash [the migration ZIP](https://download.lineage.microg.org/extra) and, without rebooting, flash the LineageOS for microG ZIP.
+
+## After installing 
+
+1. Open the microG settings page (Settings | System | microG Settings) and run the self-check. This should show a page entitle 'Self-Check' and all check boxes on the page should be ticked
+2. Enable the various options on the settings page
+    - Cloud Messaging: Many apps rely on Google Cloud Messaging, a Google proprietary system to push notifications to your device. This feature is implemented in microG but, as not every user requires it, is disabled by default. If you need it, enable the "Google Device registration" and the "Google Cloud Messaging" features in the "microG Settings" app.
+    - SafetyNet: LineageOS for microG will not pass Google's SafetyNet checks 'out of the box'. There are ways of making SafetyNet pass, using add-ons sch as Magisk, but this is outside the scope of LineageOS for microG and our documentaion
+    - Location: Before using location services you need to select which online location service to use. This is not set by default, so you will be asked which service to use. We recommend the 'Positon' service.
+(More information about microG is available on [the microG project wiki pages](https://github.com/microg/GmsCore/wiki)
+
