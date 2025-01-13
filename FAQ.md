@@ -65,6 +65,10 @@ However, if you need apps which are available **only** on the Play Store, you ca
 
 We already build LineageOS for microG for every device supported by LineageOS. Find your device in our [Downloads page](https://download.lineage.microg.org/)!
 
+** Is there a changelog for your builds?**
+
+See the Lineage change logs for your device. Our build includes all changes before the date and time on which the device build was started.
+
 **Can you add support for my device? It is not supported by LineageOS though...**
 
 No. Unfortunately we don't have the time, resources or expertise to port LineageOS to new devices, or to test the results.
