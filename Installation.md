@@ -69,4 +69,4 @@ Then, depending on your recovery type, two methods apply:
     - SafetyNet: LineageOS for microG will not pass Google's SafetyNet checks 'out of the box'. There are ways of making SafetyNet pass, using add-ons sch as Magisk, but this is outside the scope of LineageOS for microG and our documentaion
     - Location: Before using location services you need to select which online location service to use. This is not set by default, so you will be asked which service to use. We recommend the 'Positon' service.
 (More information about microG is available on [the microG project wiki pages](https://github.com/microg/GmsCore/wiki)
-
+3. Enable Automatically install updates in the F-droid app settings: this will keep the microG components, and the apps you have installed from F-Droid uo-to-date without you needing to install updates manually
