@@ -1,13 +1,11 @@
-Welcome to the LineageOS for microG  wiki!
-
-The project website at https://lineage.microg.org/ is badly in need of an update, work on this is ongoing
-
-Below is the current draft of the text for the updated site
-
 # LineageOS for microG
 ![](https://github.com/lineageos4microg/lineageos4microg.github.io/blob/1510a45d2dd924fcd2bf204ca71308f2f21ffcee/images/screen_logo.jpg)
 ### ![The full Android experience without Google Apps](../../l4m-website/images/screen_logo.jpg) 
-### NOTE: This page is 'work-in-progress' and is subject to change at short notice
+
+Welcome to the LineageOS for microG  wiki!
+
+The project website is at https://lineage.microg.org/
+
 
 ## About
 LineageOS for microG is a custom Android ROM which integrates the following components:
