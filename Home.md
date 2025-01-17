@@ -56,6 +56,18 @@ A secondary objective is to make our main build tool available for other project
     - The [main project wiki](https://github.com/lineageos4microg/l4m-wiki/wiki)
     - The Docker image [`README.md`](https://github.com/lineageos4microg/docker-lineage-cicd#) and [wiki](https://github.com/lineageos4microg/docker-lineage-cicd/wiki) 
 
+### Project Status
+
+The project is currently in a fairly stable state:
+- we are (mostly) achieving our objective of delivering monthly builds
+- the only essential work that is ongoing is to
+    - monitor the delivery process,  to fix any problems that may occur, and to make any changes that are needed to ensure that the problems do not recur
+    - to make any changes needed when upstreams make changes. In particular, when LineageOS introduces support for a new Android version and / or drops support for older Android versions
+
+The project is therefore - in the opinion of the currently active maintainers - essentially 'feature complete' and in 'maintenance' mode. The only change that we believe might significantly improve the project is to support other classes of Android devices, specifically
+- `Minimal` & `Android TV` devices (see Note 2)
+- [`Treble-capable`](https://www.xda-developers.com/list-android-devices-project-treble-support/) devices which are not officially supported by LOS.  [As has recently been suggested](https://github.com/lineageos4microg/docker-lineage-cicd/issues/462) building for the `lineage_gsi` target would make our builds available for and usable on these devices.
+
 ### Build Targets and Frequency
 
 We build for the same devices as LineageOS using [their list of build targets](https://github.com/LineageOS/hudson/blob/main/lineage-build-targets) as the input to our build run.
