@@ -47,7 +47,7 @@ A secondary objective is to make our main build tool available for other project
 - of LineageOS for microG, 'vanilla' LineageOS, and / or other LOS-based custom ROMs (e.g. [IodéOS](https://iode.tech/));
 - for other devices, whether or not officially supported by those projects.
 
-### Project deliverables
+### Project Deliverables
 
 1. The device-specific ROM `zip` files, for manual and OTA installation: made available in sub-directories on [the download server](https://download.lineage.microg.org/)
 2. Other device-specific `zip` and `.img` files that are needed for installing or updating the ROM zip file (e.g. `boot.img`,  `recovery.img`).
@@ -67,6 +67,26 @@ The project is currently in a fairly stable state:
 The project is therefore - in the opinion of the currently active maintainers - essentially 'feature complete' and in 'maintenance' mode. The only change that we believe might significantly improve the project is to support other classes of Android devices, specifically
 - ~~`Minimal` & `Android TV` devices~~ (Now mostly supported)
 - [`Treble-capable`](https://www.xda-developers.com/list-android-devices-project-treble-support/) devices which are not officially supported by LOS.  [As has recently been suggested](https://github.com/lineageos4microg/docker-lineage-cicd/issues/462) building for the `lineage_gsi` target would make our builds available for and usable on these devices.
+
+### Project Priorities
+There are always changes that ***could*** be made to the project: any project can always be "improved" in some way. When any changes are suggested, we will make decisions about them according to where they fit in the following "spectrum" of priority and importance:
+1. ***Must*** be changed. Not changing them means we cannot deliver our key objectives e.g.
+  - we cannot make our builds e.g. because our build tools are failing, our build servers are unavailable or out of service;
+  - we cannot make the builds available for download e.g because the download server is unavailable or out of disk space
+  - the builds don't run e.g. the [recent bootloop](https://github.com/lineageos4microg/docker-lineage-cicd/issues/720) or [flashing](https://github.com/lineageos4microg/docker-lineage-cicd/issues/727) problems
+2. ***Should*** be changed. Changing them will significantly  
+  - improve the quality of our deliverables (bulds, tools, documentation)
+  - make life easier for users of our deliverables
+  - make life easier for project maintainers
+3. ***Could*** be fixed. Fixing them may 
+  - slightly improve quality, but take a lot of effort
+  - add new functionality (to our tools or to our builds) which is 'nice to have' but not essential e.g. keeping old builds available after official support has ended
+  - 'scratch an itch' for the project maintainers: e.g. changing the Docker image so that it can make builds of IodéOS or other custom ROMs based on lineageos4microg.
+4. ***Should not*** be changed
+  - change has limited benefit (for deliverable quality, for users, for project maintainers), but high cost / effort, or high risk
+  - change has no benefit
+
+Decisions about such changes are likely to be subjective: things like 'quality' or 'risk' can sometimes be very hard to define or to agree on. For the most part though, decisions on where a change lies on this spectrum are usually quite clear, to the project maintainers at least. 😄 
 
 ### Build Targets and Frequency
 
