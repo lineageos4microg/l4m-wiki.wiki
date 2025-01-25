@@ -69,6 +69,7 @@ The project is therefore - in the opinion of the currently active maintainers - 
 - [`Treble-capable`](https://www.xda-developers.com/list-android-devices-project-treble-support/) devices which are not officially supported by LOS.  [As has recently been suggested](https://github.com/lineageos4microg/docker-lineage-cicd/issues/462) building for the `lineage_gsi` target would make our builds available for and usable on these devices.
 
 ### Project Priorities
+
 There are always changes that ***could*** be made to the project: any project can always be "improved" in some way. When any changes are suggested, we will make decisions about them according to where they fit in the following "spectrum" of priority and importance:
 1. ***Must*** be changed. Not changing them means we cannot deliver our key objectives e.g.
   - we cannot make our builds e.g. because our build tools are failing, our build servers are unavailable or out of service;
