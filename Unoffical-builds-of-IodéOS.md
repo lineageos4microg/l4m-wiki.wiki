@@ -4,10 +4,9 @@ IodéOS is a privacy-respecting custom ROM built on LineageOS and microG: It [de
 and is available for the devices listed [here](https://gitlab.iode.tech/ota/release)
 
 LineageOS for microG uses spare capacity on our build servers to make unofficial builds of IodéOS for devices which are supported (officially or unofficially) by LineageOS and LineageOS for microG but ***not*** supported officially by IodéOS. These builds can be downloaded from [this directory on our download server](https://download.lineage.microg.org/IodeOS/). Note that 
-- these builds have received very little or no testing, so USE THEM AT YOUR OWN RISK
-- OTA updates are not available (yet 😄) for these builds. Updates will be publicised in the [OTA COmmunity Forums](https://community.iode.tech/latest), and will need to be installed manually.
-
-This page lists the devices and provides links to the unofficial builds of IodéOS, and to device details and / or installation instructions
+- these builds have received very little or no testing, so USE THEM AT YOUR OWN RISK;
+- OTA updates are not available (yet 😄) for these builds. Updates will be publicised in the [OTA COmmunity Forums](https://community.iode.tech/latest), and will need to be installed manually;
+- the builds should be installed by booting to recovery on the device and flashing using `adb sideload ` on the computer.
 
 ### Devices [that are officially supported by LineageOS](https://wiki.lineageos.org/devices/#sony)
 but not supported officially by Iodé.
