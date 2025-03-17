@@ -10,8 +10,8 @@ LineageOS for microG uses spare capacity on our build servers to make unofficial
 
 ### Devices [that are officially supported by LineageOS](https://wiki.lineageos.org/devices/#sony)
 but not supported officially by Iodé.
- Manufacturer|Model | IodéOS / Android / LOS version |
-|:-- | :-- | :--: |
+ Manufacturer|Model | IodéOS / Android / LOS version | Notes
+|:-- | :-- | :--: | --- |
 |Sony |[Xperia 1 II `pdx203`](https://wiki.lineageos.org/devices/pdx203) | v6 / A15 / 22.1 | 
 |Sony |[Xperia 1 III `pdx215`](https://wiki.lineageos.org/devices/pdx215) | v6 / A15 / 22.1 |
 |Sony |[Xperia 1 V `pdx234`](https://wiki.lineageos.org/devices/pdx234) | v6 / A15 / 22.1 |
@@ -31,8 +31,8 @@ but not supported officially by Iodé.
 |Google | [Pixel 4a `sunfish`](https://wiki.lineageos.org/devices/sunfish/) | v6 / A15 / 22.1 
 |Google | [Pixel 4a 5G `bramble`](https://wiki.lineageos.org/devices/bramble/) | v6 / A15 / 22.1 
 |Google | [Pixel 5a `barbet`](https://wiki.lineageos.org/devices/barbet/) | v6 / A15 / 22.1 
-|Essential | [PH-1 `mata`](https://wiki.lineageos.org/devices/mata/5265) | v6 / A15 / 22.1 
-|OnePlus | [Nord N10 5G `billie`](https://wiki.lineageos.org/devices/billie) | v5 / A14 / 21.0 |
+|Essential | [PH-1 `mata`](https://wiki.lineageos.org/devices/mata/5265) | v6 / A15 / 22.1  | Not built yet
+|OnePlus | [Nord N10 5G `billie`](https://wiki.lineageos.org/devices/billie) | v5 / A14 / 21.0 | Not built yet
 
 For these devices 
 - follow the LineageOS installation instructions
@@ -41,8 +41,8 @@ For these devices
 ### Devices that are not supported officially supported 
 by either LineageOS or IodéOS
 
-|Device | IodéOS / Android / LOS version | Recovery |
-|:-- | :-- | :-- | 
+|Device | IodéOS / Android / LOS version | Recovery | Notes
+|:-- | :-- | :-- | --- |
 |Xperia XZ1 `poplar`* | v5 / A14 / 21.0 | [twrp-3.6.2_12-0-20221002-poplar.img](https://sourceforge.net/projects/yoshino/files/poplar/twrp/) | 
 |Xperia XZ1 Dual SIM `poplar_dsds` | v5 / A14 / 21.0 | [twrp-3.6.2_12-0-20221002-poplar_dsds.img](https://sourceforge.net/projects/yoshino/files/poplar/twrp/) |
 |Xperia XZ Premium `maple` | v5 / A14 / 21.0 | [twrp-3.6.2_12-0-20221002-maple_dsds.img](https://sourceforge.net/projects/yoshino/files/maple/twrp/) |
