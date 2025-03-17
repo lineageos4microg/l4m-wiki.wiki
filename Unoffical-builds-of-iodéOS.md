@@ -1,16 +1,16 @@
-IodéOS is a privacy-respecting custom ROM built on LineageOS and microG: It [describes itself](https://iode.tech/iodeos/) as 
+iodéOS is a privacy-respecting custom ROM built on LineageOS and microG: It [describes itself](https://iode.tech/iodeos/) as 
 > an android operating system freed from Google trackers*
 
 and is available for the devices listed [here](https://gitlab.iode.tech/ota/release)
 
-LineageOS for microG uses spare capacity on our build servers to make unofficial builds of IodéOS for devices which are supported (officially or unofficially) by LineageOS and LineageOS for microG but ***not*** supported officially by IodéOS. These builds can be downloaded from [this directory on our download server](https://download.lineage.microg.org/IodeOS/). Note that 
+LineageOS for microG uses spare capacity on our build servers to make unofficial builds of iodéOS for devices which are supported (officially or unofficially) by LineageOS and LineageOS for microG but ***not*** supported officially by iodéOS. These builds can be downloaded from [this directory on our download server](https://download.lineage.microg.org/IodeOS/). Note that 
 - these builds have received very little or no testing, so USE THEM AT YOUR OWN RISK;
 - OTA updates are not available (yet 😄) for these builds. Updates will be publicised in the [OTA COmmunity Forums](https://community.iode.tech/latest), and will need to be installed manually;
 - the builds should be installed by booting to recovery on the device and flashing using `adb sideload ` on the computer.
 
 ### Devices [that are officially supported by LineageOS](https://wiki.lineageos.org/devices/#sony)
-but not supported officially by Iodé.
- Manufacturer|Model | IodéOS / Android / LOS version | Notes
+but not supported officially by iodé.
+ Manufacturer|Model | iodéOS / Android / LOS version | Notes
 |:-- | :-- | :--: | --- |
 |Sony |[Xperia 1 II `pdx203`](https://wiki.lineageos.org/devices/pdx203) | v6 / A15 / 22.1 | 
 |Sony |[Xperia 1 III `pdx215`](https://wiki.lineageos.org/devices/pdx215) | v6 / A15 / 22.1 |
@@ -39,9 +39,9 @@ For these devices
 - use the recovery image (and any other images required for installation) from the device-specific directory [of the download server](https://download.lineage.microg.org/IodeOS/)
 
 ### Devices that are not supported officially supported 
-by either LineageOS or IodéOS
+by either LineageOS or iodéOS
 
-|Device | IodéOS / Android / LOS version | Recovery | Notes
+|Device | iodéOS / Android / LOS version | Recovery | Notes
 |:-- | :-- | :-- | --- |
 |Xperia XZ1 `poplar`* | v5 / A14 / 21.0 | [twrp-3.6.2_12-0-20221002-poplar.img](https://sourceforge.net/projects/yoshino/files/poplar/twrp/) | 
 |Xperia XZ1 Dual SIM `poplar_dsds` | v5 / A14 / 21.0 | [twrp-3.6.2_12-0-20221002-poplar_dsds.img](https://sourceforge.net/projects/yoshino/files/poplar/twrp/) |
@@ -53,4 +53,4 @@ For these devices
 - use the device-specific build of TWRP recovery from the ['yoshino Files' sourceforge project](https://sourceforge.net/projects/yoshino/files/) (linked in the table)
 - installation instructions can be found in the XDA Forum thread for the unofficial LineageOS build for the device
 
-`*` Note that `poplar` ***is*** officially supported by IodéOS, but only at version 4. I have no idea whether the unofficial 5.1 build can be dirty flashed over the official v4 build or whether a format / factory rest is required. Feedback welcome!
+`*` Note that `poplar` ***is*** officially supported by iodéOS, but only at version 4. I have no idea whether the unofficial 5.1 build can be dirty flashed over the official v4 build or whether a format / factory rest is required. Feedback welcome!
