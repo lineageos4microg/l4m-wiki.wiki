@@ -17,6 +17,7 @@ but not supported officially by iodé.
 |Sony |[Xperia 1 V `pdx234`](https://wiki.lineageos.org/devices/pdx234) | v6 / A15 / 22.1 |
 |Sony |[Xperia 10 `kirin`](https://wiki.lineageos.org/devices/kirin) | v6 / A15 / 22.1 |
 |Sony |[Xperia 10 Plus `mermaid`](https://wiki.lineageos.org/devices/mermaid) | v6 / A15 / 22.1 |
+|Sony |[Xperia 10 V `pdx234`](https://wiki.lineageos.org/devices/pdx234) | v6 / A15 / 22.1 |
 |Sony |[Xperia 5 II `pdx206`](https://wiki.lineageos.org/devices/pdx206) | v6 / A15 / 22.1 |
 |Sony |[Xperia 5 III `pdx214`](https://wiki.lineageos.org/devices/pdx214) | v6 / A15 / 22.1 |
 |Sony |[Xperia XA2 Plus `voyager`](https://wiki.lineageos.org/devices/voyager) | v6 / A15 / 22.1 | 
