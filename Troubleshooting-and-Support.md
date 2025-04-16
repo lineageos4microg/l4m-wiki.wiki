@@ -5,7 +5,7 @@ The LineageOS for MicroG project and the currently active maintainers do not hav
 - the number of active volunteer maintainers / contributors is very small, and we spend what time we have trying to ensure that the process of making regular builds keeps going. We can generally investigate problems with the build tools, but not with the ROM itself;
 - we don't have access to any devices for testing / debugging
 
-[The issue tracker for the `docker-lineage-cicd`repository](https://github.com/lineageos4microg/docker-lineage-cicd/issues)[project issue tracker][issue-tracker] is mostly for tracking problems with the Docker build tool. It is ***not*** intended for tracking problems with ***installing*** or ***running*** the LineageOS for MicroG ROM. If you run into such problems, our advice is to work through the following steps to see if they help. (Make a backup of your user apps & data first):
+[The issue tracker for the `docker-lineage-cicd`repository](https://github.com/lineageos4microg/docker-lineage-cicd/issues) is mostly for tracking problems with the Docker build tool. It is ***not*** intended for tracking problems with ***installing*** or ***running*** the LineageOS for MicroG ROM. If you run into such problems, our advice is to work through the following steps to see if they help. (Make a backup of your user apps & data first):
 - full power off and restart
 - factory reset
 - format data partition
@@ -26,7 +26,7 @@ Our public github repos have issue trackers, where any github user can create ne
     - how our limited documentation (primarily the `README.md`) could be improved
 
 They are not intended for
-- problems 'owned' by the upstream projects (see Note 3) e.g  incorrect functionality, or requests for new or different functionality in
+- problems 'owned' by the upstream projects e.g  incorrect functionality, or requests for new or different functionality in
     - apps which are 'built-in' to LineageOS
     - microG components (unless the incorrect functionality is  caused by our integration of those components)
 - problems which are out of scope, i.e. problems in our upstream projects (LineageOS. microG, F-Droid), or device-specific issues. Upstream projects have their own channels for supporting users.
