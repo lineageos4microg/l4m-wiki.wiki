@@ -5,8 +5,8 @@ and is available for the devices listed [here](https://gitlab.iode.tech/ota/rele
 
 LineageOS for microG uses spare capacity on our build servers to make unofficial builds of iodéOS for devices which are supported (officially or unofficially) by LineageOS and LineageOS for microG but ***not*** supported officially by iodéOS. These builds can be downloaded from [this directory on our download server](https://download.lineage.microg.org/IodeOS/). Note that 
 - these builds have received very little or no testing, so USE THEM AT YOUR OWN RISK;
-- OTA updates are not available (yet 😄) for these builds. Updates will be publicised in the [OTA COmmunity Forums](https://community.iode.tech/latest), and will need to be installed manually;
-- the builds should be installed by booting to recovery on the device and flashing using `adb sideload ` on the computer.
+- OTA updates are not available (yet 😄) for these builds. Updates will be publicised in the [Iodé Community Forums](https://community.iode.tech/latest), and will need to be installed manually;
+- the builds should be installed by booting to recovery on the device and flashing using `adb sideload` on the computer.
 
 ### Devices [that are officially supported by LineageOS](https://wiki.lineageos.org/devices/#sony)
 but not supported officially by iodé.
@@ -54,4 +54,4 @@ For these devices
 - use the device-specific build of TWRP recovery from the ['yoshino Files' sourceforge project](https://sourceforge.net/projects/yoshino/files/) (linked in the table)
 - installation instructions can be found in the XDA Forum thread for the unofficial LineageOS build for the device
 
-`*` Note that `poplar` ***is*** officially supported by iodéOS, but only at version 4. I have no idea whether the unofficial 5.1 build can be dirty flashed over the official v4 build or whether a format / factory rest is required. Feedback welcome!
+`*` Note that `poplar` ***is*** officially supported by iodéOS, but only at version 4. I have no idea whether the unofficial 5.1 build can be dirty flashed over the official v4 build or whether a format / factory reset is required. Feedback welcome!
