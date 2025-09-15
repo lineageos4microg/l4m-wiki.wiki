@@ -56,6 +56,14 @@ Yes. We aim to do a build run once a month, which will deliver OTA updates, as w
 
 No.
 
+**My update failed to install. What should I do?**
+
+If installing an update using the updater app fails, download the update to your computer and install it via adb sideload on the computer and recovery on the phone
+
+**My phone is bootlooping after installing an update. What should I do?**
+
+See [here](https://github.com/lineageos4microg/l4m-wiki/wiki/Installation#bootloops)
+
 **Can I install apps from the Play Store on this ROM?**
 
 F-Droid is included in our ROM, so you can freely download all the FOSS apps on their repositories.
