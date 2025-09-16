@@ -58,7 +58,7 @@ No.
 
 **My update failed to install. What should I do?**
 
-If installing an update using the updater app fails, download the update to your computer and install it via adb sideload on the computer and recovery on the phone
+If installing an update using the updater app fails, download the update to your computer and install it via `adb sideload` on the computer and recovery on the phone. Also, in Developer settings, check the value of the "Automatic System Updates" toggle in Developer settings: it should be enabled - if it is not, that may be the cause of the problem.
 
 **My phone is bootlooping after installing an update. What should I do?**
 
