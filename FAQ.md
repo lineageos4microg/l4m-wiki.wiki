@@ -32,6 +32,10 @@ When that change was implemented, we decided to continue with LineageOS for micr
 - don't make builds with microG already installed, and with F-Droid installed and pre-configured to keep microG updated. 
 - still refuse to provide any support - or do so reluctantly - in their irc/discord and reddit support channels for builds with microG installed, because it's 'unofficial'.
 
+**How does LineageOS for microG compare to other 'de-Googled' ROMS such as IodéOS or /e/ OS?**
+
+That question is beyond the scope of this FAQ. You could try reading [this wiki post](https://codeberg.org/petefoths-projects/unofficial-l4m-builds/wiki/los4microg-vs-Iod%C3%A9OS-vs-/e/OS) from one of the project maintainers for their personal view.
+
 **Does my device need to be rooted before installing or using LineageOS for microG?**
 
 No. 
