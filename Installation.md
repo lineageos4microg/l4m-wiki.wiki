@@ -23,9 +23,11 @@ Upgrading from one version of LineageOS to a higher version (e.g. LineageOS 20.0
 For some devices, the upgrade instructions specify that a factory reset / data wipe or format is required. If that is true for your device, ***do not ignore the requirement*** (in the hope that you won't lose your user-installed apps and data): if you do not perform the factory reset, your device will probably fail to boot after the upgrade. If you want to keep your user-installed apps and data and your device requires a factory reset, then checkout the solutions in [this wiki page](https://github.com/lineageos4microg/docker-lineage-cicd/wiki/Backup-Migrate-Downgrade). They won't backup 'EVERYTHING' , but they are the best I've found.
 
 ## Downgrading
-Downgrading from one version of LineageOS for microG to an ealier or lower version, is generally ***not*** possible, even if they are the same Android version. If you want to do that, you will have to format your data partition and perform a clean installation. If you need to go down that path, then checkout the backup options described in the previous section.
+Downgrading from one version of LineageOS for microG to an earlier or lower version, is generally ***not*** possible, even if they are the same Android version. If you want to do that, you will have to format your data partition and perform a clean installation. If you need to go down that path, then checkout the backup options described in the previous section.
 
 ## Failed updates and 'boot loops'
+
+Sometimes updates can fail because the ROM zip file is corrupted. Our download servers have `sha256sum` files for each ROM zip file (and for the other files available for download). These can be used with the `sha256sum` command to verify the integrity of the downloaded files as described [here](https://commandmasters.com/commands/sha256sum-common/).
 
 ### Failed updates
 If installing an update using the updater app fails, download the update to your computer and install it via `adb sideload` on the computer and recovery on the phone
