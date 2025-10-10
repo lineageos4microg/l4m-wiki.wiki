@@ -40,9 +40,9 @@ No.
 
 No.
 
-**When I look in Settings | About phone | build number, I see that my build is called `userdebug`. Isn't this a security problem?**
+**When I look in Settings | About phone | Build number, I see that my build is called `userdebug`. Isn't this a security problem?**
 
-Not in the opinion of this project, or of the official LineageOS project on which it is based, which also ships `userdebug` builds. If you want to find out more about why the project feels this is not a security problem, please read [this post](https://github.com/madaidans-insecurities/madaidans-insecurities.github.io/issues/1#issue-601833748)by a very experienced custom ROM developer / maintainer. If you are not convinced, then you can use [our Docker image](https://github.com/lineageos4microg/docker-lineage-cicd) to make `user` builds instead. But we don't recommend that you waste your time doing that 😉 
+Not in the opinion of this project, or of the official LineageOS project on which it is based, which also ships `userdebug` builds. If you want to find out more about why the project feels this is not a security problem, please read [this post](https://github.com/madaidans-insecurities/madaidans-insecurities.github.io/issues/1#issue-601833748) by a very experienced custom ROM developer / maintainer. If you are not convinced, then you can use [our Docker image](https://github.com/lineageos4microg/docker-lineage-cicd) to make `user` builds instead. But we don't recommend that you waste your time doing that 😉 
 
 **Can I root my device after I have installed microG?**
 
