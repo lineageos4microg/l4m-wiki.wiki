@@ -118,23 +118,9 @@ We plan to continue to do this as often as we can. The frequency of these builds
 In September 2025  the project started to include [a patch which improved the Play Integrity performance of our builds](https://github.com/lineageos4microg/docker-lineage-cicd/issues/784#issuecomment-3335739822), allowing some apps to work which had previously not worked. Unfortunately the patch also caused a small number of apps which had worked fine without the patch to stop working (See [here](https://github.com/lineageos4microg/docker-lineage-cicd/issues/797) and [here](https://xdaforums.com/t/rom-lineageos-21-0-unofficial-1-1-2024-06-16.4658694/post-90283433)). We believe this only affects a very small number of devices, so all our regular monthly bilds will ***include*** the patch. Any users who find that the patch causes an app they use to stop working, can email us using the link below, specifying the manufacturer, device name and codename of their device, and the app which is 'broken' by the patch. We will then try to make builds available for that device ***without*** the patch. These builds will be made when time and available resources on our build servers permit.
 
 <a  
-    href="mailto:los4microg@mailbox.org?subject=Request NO_PI_PATCH build&body=I would like to request a NO_PI_PATCH build for device \<manufacturer>, \<device name>, \<codename>. Broken app: ??"  >
+    href="mailto:los4microg@mailbox.org?subject=Request NO_PI_PATCH build&body=I would like to request a NO_PI_PATCH build for device <manufacturer>, <device name>, <codename>. Broken app: ??"  >
     Request NO_PI_PATCH build
 </a>
-
-
-
-
-
-
-We therefore decided to [alternate our monthly build runs between building with and without the patch](https://github.com/lineageos4microg/docker-lineage-cicd/issues/798).
-
-Most users (who _**don't**_ use apps that either need or are broken by the PI patch) should not be affected by the patch, and can safely install any OTA update that arrives in the Updater app.
-
-There are two groups of users who  ***are*** affected by builds including the Play Integrity patch
-1. Users who use the Nationwide UK banking and (possibly) Revolut apps (or any other app that did not work before we included the PI patch in our build). These users are currently better off that they were: these apps will now work, and will continue to work so long as users take care when receiving OTA updates to ***not*** install an update where the filename includes the text `NO-PI-PATCH`;
-2. Users who use  Deutsche Bank Photo Tan or  Triodos Bank apps (NL & UK). These users are ***slightly*** worse off than they were. They need to  take care when receiving OTA updates to  ***only*** install an update where the filename includes the text `NO-PI-PATCH`.
-
 
 #### Builds for devices no longer supported by LineageOS
 
