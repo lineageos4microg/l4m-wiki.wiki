@@ -122,6 +122,16 @@ In September 2025  the project started to include [a patch which improved the Pl
     Request NO_PI_PATCH build
 </a>
 
+#### Unresolved security issue
+
+An issue has been raised in our issue tracker that APEX files are signed with test keys rather than with the project's own signing keys. This creates a vulnerability that has been present in our ROMs since LineageOS 19 builds. Having investigated this issue, the project maintainers believe that:
+1. according to [this description of the vulnerability](https://rtx.meta.security/exploitation/2024/01/30/Android-vendors-APEX-test-keys.html), it seems that it is a very small attack surface: the attacker must have physical access to the device and to a computer authorised for debugging, all without the knowledge of the device owner;
+2. the risk to users of our ROMs in day to day usage of our ROMs is minimal;
+3. fixing the issue for all our users would involve the implementation, testing and distribuition of a 'migration script' to run on approximately 250 devices;
+4. the project does not have the time or resources to do that, though we would welcome anyone who could help with this or with another means of fixing the issue.
+
+So the issue is currently ***not*** fixed, and will not be fixed unless there is an easy 'system-wide' fix that will prevent / disable updating APEXs separately from updating the whole ROM. 
+
 #### Builds for devices no longer supported by LineageOS
 
 When LineageOS stop supporting a device, the last LineageOS for MicroG build will be kept available on [our download server](https://download.lineage.microg.org/)
