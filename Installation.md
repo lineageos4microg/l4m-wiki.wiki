@@ -16,9 +16,16 @@ In both these cases, problems may be encountered with app permissions, both for 
 
 If you are 'dirty' flashing, it is a good idea to backup your user-installed apps and data in case the 'dirty' flash fails.
 
+## Top tip when updating or upgrading: Keep an old recovery image around!
+Most updates and updates go well, but occasionally bad things happen and your device won't boot into the version you've flashed, so you want to flash an earlier version. But the recovery you just installed with the new version won't allow that because it sees the old version as a 'downgrade'. 
+
+The solution is to flash an older recovery image: either the one corresponding to the old version you want to flash or an even older one. Then you should be able to flash the earlier version. If you were upgrading (to a higher Android version) when the problem occurred and the device didn't manage to boot, then 'dirty flashing` the older version _**may**_ work, leaving your user-installed apps and data intact. If it doesn't, flashing the old version with the old recovery should at least give you a working system.
+
+We keep a couple of versions of each ROM on the download server, so you can _**usually**_ find the older recovery: look for the `-boot.img` or `recovery.img` depending on the installation instructions for your device. But I also keep an old recovery image on my PC for each of my devices, just in case the download server doesn't have one available.
+
 ## Upgrade to a higher Android / LineageOS version
 
-Upgrading from one version of LineageOS to a higher version (e.g. LineageOS 20.0, based on Android 13, to LineageOS 21.0 , based on Android 14) cannot be done by the Updater app. The new version will have to be installed manually. The instructions vary between devices, so find your device in the [LineageOS Devices Wiki page]() and follow the links to the upgrade instrcutions for that device.
+Upgrading from one version of LineageOS to a higher version (e.g. LineageOS 20.0, based on Android 13, to LineageOS 21.0 , based on Android 14) cannot be done by the Updater app. The new version will have to be installed manually. The instructions vary between devices, so find your device in the [LineageOS Devices Wiki page]() and follow the links to the upgrade instructions for that device.
 
 For some devices, the upgrade instructions specify that a factory reset / data wipe or format is required. If that is true for your device, ***do not ignore the requirement*** (in the hope that you won't lose your user-installed apps and data): if you do not perform the factory reset, your device will probably fail to boot after the upgrade. If you want to keep your user-installed apps and data and your device requires a factory reset, then checkout the solutions in [this wiki page](https://github.com/lineageos4microg/docker-lineage-cicd/wiki/Backup-Migrate-Downgrade). They won't backup 'EVERYTHING' , but they are the best I've found.
 
