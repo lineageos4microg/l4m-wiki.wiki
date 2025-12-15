@@ -22,7 +22,7 @@ In the view of the project maintainers, if you installed the build from the down
 ### Questions and clarifications
 
 The project maintainers do not have the 'bandwidth' to engage in online discussion about this issue. We will however
-- monitor any questions and comments about it in our communication channels (primarily the [XDA Forum thread](https://xdaforums.com/t/lineageos-for-microg.3700997/) and [this issue in our github issue tracker](https://github.com/lineageos4microg/docker-lineage-cicd/issues/???), but also on [the IodéOS community forums](https://community.iode.tech/latest), and the `microG` Matrix room `#microG:matrix.org` );
+- monitor any questions and comments about it in our communication channels (primarily the [XDA Forum thread](https://xdaforums.com/t/lineageos-for-microg.3700997/) and [this issue in our github issue tracker](https://github.com/lineageos4microg/docker-lineage-cicd/issues/835), but also on [the IodéOS community forums](https://community.iode.tech/latest), and the `microG` Matrix room `#microG:matrix.org` );
 - periodically update this document, answering any questions and requests for clarification that have come up in those channels;
 - post notifications in those channels of changes to this document and any other relevant events.
 
