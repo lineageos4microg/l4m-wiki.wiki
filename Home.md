@@ -58,11 +58,11 @@ An attacker could have made a malicious build, and signed it using the compromis
 
 Please read [this section of the wiki ](https://github.com/lineageos4microg/l4m-wiki/wiki/December-2025-security-issues#unauthorised-builds-risk-and-actions)for more information on this possible risk
 
-## Is my phone compromised?
+## 3.Is my phone compromised?
 
 In the view of the project maintainers, if you installed the build from the download server (either manually or via OTA), then ***almost*** certainly not. Please read [this section of the wiki](https://github.com/lineageos4microg/l4m-wiki/wiki/December-2025-security-issues)
 
-### Questions and clarifications
+## 4. Questions and clarifications
 
 The project maintainers do not have the 'bandwidth' to engage in online discussion about this issue. We will however
 - monitor any questions and comments about it in our communication channels (primarily the [XDA Forum thread](https://xdaforums.com/t/lineageos-for-microg.3700997/) and [this issue in our github issue tracker](https://github.com/lineageos4microg/docker-lineage-cicd/issues/835), but also on [the IodéOS community forums](https://community.iode.tech/latest), and the `microG` Matrix room `#microG:matrix.org` );
