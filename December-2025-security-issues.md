@@ -32,7 +32,7 @@ In the view of the project maintainers, if you installed the build from the down
 #### Has this happened?
 - For the most recent builds (dated from 1st September: our logs show that the compromised `rsync` key was only used to access the download server by authorided users - the project maintainers and our download servers. So there is no evidence that an attacker did try step 3. ***However***, it is theoretically possible that an attacker could have used another exploit - one unknown to us and to the Debian distribution maintainers - to elevate the provileges of the `rsync` user, allowing them to manipulate the log files in such way as to hide the unauthorised access. In the view of the project maintainers, while this is possible, we firmly believe that it is extremely unliklely, and did not actually happen.
 - For builds made before 10th January 2025, the keys were not publicly visible and had not been compromised, we can be confident hat these builds are not compromised.
-- For builds made between those dates, we no longer have access to the access logs, so a malicious build ***could*** have been made and uploaded. If your phone was running a build made in this period please contact use via GitHub, XDA or [email](mailto:los4microg@mailbox.org)
+- For builds made between those dates, we no longer have access to the access logs, so a malicious build ***could*** have been made and uploaded. If your phone was running a build made in this period please contact use via GitHub, XDA or [email](mailto:los4microG@mail.co.uk (The email address in this link was changed on Wed 17 December 2025 at 22:20 GMT)
 
 ### Questions and clarifications
 
