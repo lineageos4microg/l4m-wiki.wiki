@@ -1,5 +1,11 @@
 Follow the LineageOS installation instructions for your device, which can be accessed from the [LineageOS Devices wiki pages](https://wiki.lineageos.org/devices/). If the LineageOS installation instructions require or refer to any `.img` files, these files can be found in the same directory on the download server as the ROM `.zip` file.
 
+Before installing the ZIP you should check that it has the correct signature. You have to use a Python script to verify the signature, available [[text](url)](https://github.com/lineageos4microg/update_verifier). Install Python 3 (if not already done) and the required packages (as explained in the README), then run:
+
+    python3 update_verifier.py lineageos4microg_pubkey lineage-microG.zip
+
+You should also use the `sha256sum` file to verify that the file was not corrupted during download.
+
 ## 'Clean' and 'dirty' flashing
 
 A 'clean' flash is when the data partition is wiped and/or formatted before the ROM is installed. This will remove all user-installed apps and data. It is sometimes referred to as a 'fresh installation'.
