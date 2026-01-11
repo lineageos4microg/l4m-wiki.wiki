@@ -178,15 +178,6 @@ We plan to continue to do this as often as we can. The frequency of these builds
 
 (** For now at least. OTA updates for these 'vanilla' LOS builds is on the ToDo list)
 
-#### Builds including the Play Integrity Patch
-
-In September 2025  the project started to include [a patch which improved the Play Integrity performance of our builds](https://github.com/lineageos4microg/docker-lineage-cicd/issues/784#issuecomment-3335739822), allowing some apps to work which had previously not worked. Unfortunately the patch also caused a small number of apps which had worked fine without the patch to stop working (See [here](https://github.com/lineageos4microg/docker-lineage-cicd/issues/797) and [here](https://xdaforums.com/t/rom-lineageos-21-0-unofficial-1-1-2024-06-16.4658694/post-90283433)). We believe this only affects a very small number of devices, so all our regular monthly builds will ***include*** the patch. Any users who find that the patch causes an app they use to stop working, can email us using the link below, specifying the manufacturer, device name and codename of their device, and the app which is 'broken' by the patch. We will then try to make builds available for that device ***without*** the patch. These builds will be made when time and available resources on our build servers permit.
-
-<a  
-    href="mailto:los4microg@mailbox.org?subject=Request NO_PI_PATCH build&body=I would like to request a NO_PI_PATCH build for device <manufacturer>, <device name>, <codename>. Broken app: ??"  >
-    Request NO_PI_PATCH build
-</a>
-
 #### Unresolved security issue
 
 An issue has been raised in our issue tracker that APEX files are signed with test keys rather than with the project's own signing keys. This creates a vulnerability that has been present in our ROMs since LineageOS 19 builds. Having investigated this issue, the project maintainers believe that:
