@@ -35,64 +35,6 @@ _________________________
 # LineageOS for microG: December 2025 security issues
 At 09:25GMT on Monday 8th December 2025, the project was informed, by XDA Forums user `j4nn`, in an XDA Forums Private Message, about a security issue affecting the project, and its download server (which also serves the front page of the project website).
 
-## Update Mon 22 December: Resuming builds 
-
-We have now completed the tasks that were needed to recover from these security issues:
-- our website and download server are running on a new cloud VM, rebuilt from scratch, with a new storage volume attached, and with access controlled by newly created and deployed `ssh` keys;
-- our build servers are using a new set of package signing keys to sign the builds we make and publish.
-
-We believe we are ready to start making new builds, and making them available for download. That will start after one more review by the team of what we have done so far.
-
-Builds for all devices should appear over the coming days, as each build is made. Making builds for all the current officially supported devices (Lineage 23.0 and 22.3 branches) should take around 3 weeks, if all goes well. They will be followed by builds for 'legacy' devices (21.1, 20.0 and 18.1 branches), and we hope that a 'full set' of LineageOS for microG builds will be available in roughly one month's time.
-
-These builds will appear as updates available in the Updater app. They can be ***downloaded*** in the Updater app, but when the download completes, a message will appear at the bottom of the screen sayng *"Update verfication failed"* due to the new build signing key. Additionally, if you manually download the update and attempt to install it using the Updater app, you will receive the message *"Failed to import local update".* In short, ***the new builds cannot be installed in the Updater app***. If for any reason the Updater app does not prevent you from attempting to install using  - even though we have not seen this in our testing - be warned that your data could be corrupted, making it necessary to factory reset / format data.
-
-### Installing the new builds
-
-**Do *not* try to install the new build using the Updater app**
-
-We recommend installing these new builds by folowing these steps:
-1. Take a backup, using SeedVault and / or [Android Backup Project](https://github.com/AndDiSa/android_backup_project) (if you have access to a Linux machine, real or virtual). This ***should not*** be necessary, but it's a useful step 'just in case'.
-2. Download the new build zip file from [the Download server](https://download.lineage.microg.org/) or by by getting the download URL from the "3 dots --> Copy URL" option next to the newly advertised build in the Updater app.
-3. Boot your device into recovery, and flash the new ROM zip file using `adb sideload` on your computer. Detailed instructions for these steps are available from the LineageOS installation instructions for your device (which can be found by following the links from their ['Devices' wiki page](https://wiki.lineageos.org/devices/)). The recovery will report *"Signature verification failed: Install anyway?"* Choose *"Yes"* as it is understood the new build uses a different signing key than the old builds.
- 
-### Apex signing issue is not fixed
-
-While working on these security issues, we looked at the possibility of fixing the [previously reported Apex signing vulnerabilty](https://github.com/lineageos4microg/l4m-wiki/wiki/#unresolved-security-issue). Unfortunately, fixing that issue would have taken significantly more time and effort, and would have involved further inconvenience for our users. We still believe that the risk to users of our ROMs from that issue in day to day usage of our ROMs ***is minimal***, so we decided not to try to fix it alongside these issues. That issue is therefore still unresolved, and likely to remain so for some time.
-## TL:DR
-
-The project had a security problem - project private keys were visible in a publicly visible online git repository. This issue potentially 
-- affected the reliability and integrity of the download server and the files it made available for download and OTA update
-- allowed an attacker to make a build and sign it with compromised signing keys, so that the build would appear to have been made by the project.
-
-## 1. Potential unauthorised access to the download server
-
-As soon as we were able, we stopped the server from serving content for downloads and OTA update, removed existing files, revoked the compromised `rsync` key, and installed a new one. The website is now being served from a new server and the old server has been taken offline. The server is still online, serving the website.
-
-We do not believe that the server was ever actually compromised, but we cannot guarantee that. So we are in the process of building from scratch and testing a new server, which we will know to be trustworthy. Once this comes online, we can be confident that files made available on the new server can be trusted. We believe that the actions we have taken, and plan to take in the future, are proportionate to the scale of - and the potential threats posed by - the problem, and sufficient to ensure that users can safely install the files that will be made available on the new server.
-
-Please read [this section of the wiki ](https://github.com/lineageos4microg/l4m-wiki/wiki/December-2025-security-issues#unauthorised-access-and-upload-risk-and-actions)for more information on this possible risk
-
-## 2. Potential malicious builds signed with project keys
-
-An attacker could have made a malicious build, and signed it using the compromised signing keys, so he the malicious build would effectively be signed with the project keys, and therefore be trustworthy. We are no aware of any such builds
-1. being uploaded to the download server
-2. being circulated elsewhere
-
-Please read [this section of the wiki ](https://github.com/lineageos4microg/l4m-wiki/wiki/December-2025-security-issues#unauthorised-builds-risk-and-actions)for more information on this possible risk
-
-## 3.Is my phone compromised?
-
-In the view of the project maintainers, if you installed the build from the download server (either manually or via OTA), then ***almost*** certainly not. Please read [this section of the wiki](https://github.com/lineageos4microg/l4m-wiki/wiki/December-2025-security-issues)
-
-## 4. Questions and clarifications
-
-The project maintainers do not have the 'bandwidth' to engage in online discussion about this issue. We will however
-- monitor any questions and comments about it in our communication channels (primarily the [XDA Forum thread](https://xdaforums.com/t/lineageos-for-microg.3700997/) and [this issue in our github issue tracker](https://github.com/lineageos4microg/docker-lineage-cicd/issues/835), but also on [the IodéOS community forums](https://community.iode.tech/latest), and the `microG` Matrix room `#microG:matrix.org` );
-- periodically update this document, answering any questions and requests for clarification that have come up in those channels;
-- post notifications in those channels of changes to this document and any other relevant events.
-
-_____________________________
 
 
 ## About
