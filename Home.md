@@ -32,11 +32,6 @@ The project website is at <https://lineage.microg.org/>
 
 _________________________
 
-# LineageOS for microG: December 2025 security issues
-At 09:25GMT on Monday 8th December 2025, the project was informed, by XDA Forums user `j4nn`, in an XDA Forums Private Message, about a security issue affecting the project, and its download server (which also serves the front page of the project website).
-
-
-
 ## About
 LineageOS for microG is a custom Android ROM which integrates the following components:
 - [The LineageOS Android Distribution](https://lineageos.org/)<br>A free and open-source operating system for various devices, based on the Android mobile platform.
