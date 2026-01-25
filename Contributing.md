@@ -1,7 +1,7 @@
 # Contributing
 
 The way that the LineageOS for microG project tries to work is that for every change:
-1. The need for the change is documented in an issue, which describes what needs to change and, optionally how it needs to change.
+1. The need for the change is documented in an issue, which describes what needs to change, why it needs to change, and - optionally - how it needs to change.
 2. The issue will be discussed by project contributors and maintainers (by commenting on the issue), who will agree on whether the change is necessary, how it will be implemented, and who will make and test the change.
 3. When the work is done and tested (in a change-specific branch), a PR )or possibly several PRs) is raised  to merge the change into the `master` branch. The PR will describe (or link to a description of) what testing has been done, and the results of that testing.
 4. If everyone (i.e. at least one of the project maintainers, and preferably not the one who did the work) is happy, the change is merged (though the merge may be delayed until the currently monthly build run is finished).
