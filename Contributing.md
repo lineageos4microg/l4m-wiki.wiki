@@ -1,3 +1,11 @@
+# To Do
+
+- Add words about
+    - [ ] only one change / bug per issue (normally)
+    - [ ] one issue per PR (normally)
+    - [ ] don't expect fast turnaround of issues / PRs. We work part time, unless it's an emergency we don't rush things (because rushing things == bugs & mistakes). If we ever do need to work quickly, we must be extra careful abo checking the work to spot and fix the errors we made because we did stuff too quickly
+    
+
 # Contributing
 
 The way that the LineageOS for microG project tries to work is that for every change:
