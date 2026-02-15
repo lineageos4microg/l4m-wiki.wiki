@@ -76,7 +76,7 @@ The following actions will be taken as soon as practical:
 2. Use the new signing keys to make a complete set of 'known good' new builds, signed with the new signing keys. These builds will
     1. be available for manual installation only, not as OTA updates;
     2. immediately useable in a 'clean flash` i.e. after performing factory reset / format data from recovery;
-    3. not be useable for 'dirty flash` over an an exiting installation, preserving user-installed apps and data. Since the update is signed with different lkeys than the version being upgraded, the device will not boot after such a 'dirty flash'.
+    3. ~~not be useable for 'dirty flash` over an an exiting installation, preserving user-installed apps and data. Since the update is signed with different keys than the version being upgraded, the device will not boot after such a 'dirty flash'~~ That turns out not to be the case: these builds ***can*** be 'dirty flashed' without loss of data. 
 3. Investigate the ***possibility*** of implementing and testing a 'migration script' that would allow a dirty flash to succeed. We cannot gurantee that implementing such a script would possible, or achievable wthin a reasonable timescale. If users need to preserve their user-installed apps and data when installing a build signed with the new keys
     1. enable rooted debugging in the old build;
     2. backup up apps and data using the [Android Backup & Restore project](https://github.com/AndDiSa/android_backup_project) [`backup_apps.sh`](https://github.com/AndDiSa/android_backup_project/blob/master/backup_apps.sh). The documentation says it needs root, but rooted debugging is sufficient;
