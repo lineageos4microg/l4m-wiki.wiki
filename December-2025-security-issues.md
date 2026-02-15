@@ -116,6 +116,8 @@ Builds for all devices should appear over the coming days, as each build is made
 
 These builds will appear as updates available in the Updater app. They can be ***downloaded*** in the Updater app, but when the download completes, a message will appear at the bottom of the screen sayng *"Update verfication failed"* due to the new build signing key. Additionally, if you manually download the update and attempt to install it using the Updater app, you will receive the message *"Failed to import local update".* In short, ***the new builds cannot be installed in the Updater app***. If for any reason the Updater app does not prevent you from attempting to install using  - even though we have not seen this in our testing - be warned that your data could be corrupted, making it necessary to factory reset / format data.
 
+EDIT: 2026-02-15: We originally thought that these builds would not be possible to 'dirty flash' and that a clean install would be requred. I turns out we were wrong - they can be `dirty flashed` without loss of data.
+
 ### Installing the new builds
 
 **Do *not* try to install the new build using the Updater app**
