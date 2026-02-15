@@ -1,3 +1,10 @@
+UPDATE 2026-02-15:
+
+This issue has been dealt with and is now closed. Some of the information below may now be outdated, but we will not be making any further changes to it.
+
+
+
+
 # LineageOS for microG: December 2025 security issues
 At 09:25GMT on Monday 8th December 2025, the project was informed, by XDA Forums user `j4nn`, in an XDA Forums Private Message, about a security issue affecting the project, and its download server (which also serves the front page of the project website).
 
