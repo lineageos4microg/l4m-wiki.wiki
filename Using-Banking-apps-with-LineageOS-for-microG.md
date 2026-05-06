@@ -2,7 +2,7 @@
 To Do - add some introductory words on this page
 
 ## Specific Bank apps
-This section documents how well (or otherwise) specific banking apps work with LineageOS for microG.
+This section documents how well (or otherwise) specific banking apps work with LineageOS for microG. Contributions are welcome
 
 ### UK bank apps that work 'out of the box'...
 .. i.e. install the apps from Aurora Store and they work without any other actions being necessary
