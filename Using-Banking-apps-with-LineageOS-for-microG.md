@@ -1,4 +1,3 @@
-# Using Banking apps with LineageOS for microG
 
 To Do - add some introductory words on this page
 
