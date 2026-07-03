@@ -6,12 +6,12 @@ As well as the monthly LineageOS for microG (L4M) builds for the two most recent
 
 | Build | Last run| Next run
 |:---|:----| :----|
-18.1 L4M | April 26|
-18.1 LOS | May 26|
-20.0 L4M |  June 26 |
-20.0 LOS | March 26 | This month
-21.0 L4M | July 26 |  Next month
-21.0 LOS | Feb 26 | This month
+18.1 L4M | April 26|   Next month (August 26)
+18.1 LOS | May 26| September 26 (maybe)
+20.0 L4M |  June 26 |  September 26 (maybe)
+20.0 LOS | March 26 | This month (July 26)
+21.0 L4M | July 26 |  Next month (August 26)
+21.0 LOS | Feb 26 | This month  (July 26)
 
 Upstream changes for these branches
 - 21.0 <https://review.lineageos.org/q/branch:lineage-21.0+status:merged>
