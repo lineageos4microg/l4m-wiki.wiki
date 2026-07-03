@@ -1,5 +1,5 @@
-As well as the monthly LineageOS for microG (L4M) builds for the two most recent branches (i.e. the branches that the LineageOS still support and make builds for,  the project regularly makes L4M and 'vanilla' LineageOS builds (LOS) for earlier branches. This page documents, for the supported earlier branches,
-- the date of the last L4M and LOS builds 
+As well as the monthly LineageOS for microG (L4M) builds for the two most recent branches (i.e. the branches that the LineageOS project still supports and makse builds for)  the project regularly makes L4M and 'vanilla' LineageOS  (LOS) builds for earlier branches. This page documents, for the supported earlier branches,
+- the date of the last L4M and LOS builds; 
 - the planned date for the next L4M and LOS builds.
 
 (Note that we currently make L4M builds of the 21.0 branch ***every*** month, so the date of the next build run will always be 'Next month')
