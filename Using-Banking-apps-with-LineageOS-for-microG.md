@@ -15,6 +15,9 @@ UK
 Netherlands
 - [ABN AMRO banking app](https://play.google.com/store/apps/details?id=com.abnamro.nl.mobile.payments&hl=en_)
 
+Sweden
+- [BankID security app](https://play.google.com/store/search?q=bankid&c=apps&hl=en-GB) - reported working in [this XDA Forum post](https://xdaforums.com/t/lineageos-for-microg.3700997/post-90690940)
+
 ### [BoursoBank](https://play.google.com/store/apps/details?id=com.boursorama.android.clients&hl=en-GB)
 Thanks to github user [Totole](https://github.com/Totole) for this tutorial.
 
