@@ -1,17 +1,15 @@
 # To Do
 
 - Add words about
-    - [ ] only one change / bug per issue (normally)
-    - [ ] one issue per PR (normally)
     - [ ] don't expect fast turnaround of issues / PRs. We work part time, unless it's an emergency we don't rush things (because rushing things == bugs & mistakes). If we ever do need to work quickly, we must be extra careful abo checking the work to spot and fix the errors we made because we did stuff too quickly
     
 
 # Contributing
 
 The way that the LineageOS for microG project tries to work is that for every change:
-1. The need for the change is documented in an issue, which describes what needs to change, why it needs to change, and - optionally - how it needs to change.
+1. The need for the change is documented in an issue, which describes what needs to change, why it needs to change, and - optionally - how it needs to change. A single issue should ideally only reference a single problem: for multiple problems, please raise separate issues (unless the issues are so closely related that it doesn't make sense for fix them separately).
 2. The issue will be discussed by project contributors and maintainers (by commenting on the issue), who will agree on whether the change is necessary, how it will be implemented, and who will make and test the change.
-3. When the work is done and tested (in a change-specific branch), a PR )or possibly several PRs) is raised  to merge the change into the `master` branch. The PR will describe (or link to a description of) what testing has been done, and the results of that testing.
+3. When the work is done and tested (in a change-specific branch), a PR (or possibly several PRs) is raised  to merge the change into the `master` branch. The PR will describe (or link to a description of) what testing has been done, and the results of that testing. A single PR should ideally only fix a single issue in the issue tracker, unless the issues are so closely related that it doesn't make sense for fix them separately.
 4. If everyone (i.e. at least one of the project maintainers, and preferably not the one who did the work) is happy, the change is merged (though the merge may be delayed until the currently monthly build run is finished).
 
 This is an idealised workflow: for a long while there was only one project maintainer and they (I) sometimes took shortcuts. (It is interesting  / instructive to note that most of the big issues / problems we have had in the project, coincided with me taking those shortcuts.) So the current maintainers try to stick to the workflow when we are working on stuff together. And we definitely need all these steps if we are are working with someone which is not a project member.
