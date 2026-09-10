@@ -1,9 +1,3 @@
-# To Do
-
-- Add words about
-    - [ ] don't expect fast turnaround of issues / PRs. We work part time, unless it's an emergency we don't rush things (because rushing things == bugs & mistakes). If we ever do need to work quickly, we must be extra careful abo checking the work to spot and fix the errors we made because we did stuff too quickly
-    
-
 # Contributing
 
 The way that the LineageOS for microG project tries to work is that for every change:
@@ -31,4 +25,4 @@ Having done that, if you still believe a change is needed, the next step is to c
 - how it could be implemented;
 - if it has been raised (and rejected) previously, why does that rejection need to change?
 
-The project maintainers will see the issue, and respond to it, indicating how we think the issue should be handled.
+The project maintainers will see the issue, and respond to it, indicating how we think the issue should be handled. Please don't expect fast turnaround of issues / PRs. We work part time, and we don't rush things unless it's an emergency (because rushing things == bugs & mistakes). If we ever do need to work quickly, we must be extra careful aboout checking the work to spot and fix the errors we made because we did stuff too quickly.
