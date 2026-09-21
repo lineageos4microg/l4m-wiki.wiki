@@ -59,6 +59,7 @@ Heck, no! We sign all our builds with our own private keys.
 **Do you offer OTA updates?**
 
 Yes. We aim to do a build run once a month, which will deliver OTA updates, as well as the ROM zip files for manual installation
+NOte that the LineageOS Updater app has recently (late summer 2026) had a facelift, and it offers some new functionality, including a "View on LineageOS Downloads" choice in the 'three dots' menu, which has a hard-coded link to https://download.lineageos.org/<device-name>. ***That URL is not where we store our builds.*** It stores the official 'nightly', 'vanilla' LineageOS builds for a device. If you try and install one of those builds over one of our builds, the results may not be good. There is [an issue in our issue tracker](https://github.com/lineageos4microg/docker-lineage-cicd/issues/935) to fix this, but it won't get done any time soon (unless someone else has time to design and implement a fix), so please take care!
 
 **Do you offer delta updates?**
 
