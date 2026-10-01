@@ -44,6 +44,18 @@ No.
 
 No.
 
+**Can I re-lock the bootloader after installing LineageOS for microG?**
+
+Short answer: No
+
+Longer answer: The 'real-life' risks caused by an unlocked bootloader are - in our opinion - negligible for most phone users. An unlocked bootloader makes possible so-called 'evil maid' attacks. Most users don't have any maids, evil or otherwise. These attacks are hard to do with little benefit for the typical ransomware and general hackers of the world.
+
+See the following links for more discussion on this: 
+- Why re-locking the boot loader is not a good idea <https://www.reddit.com/r/LineageOS/comments/n7yo7u/a_discussion_about_bootloader_lockingunlocking/>
+- More bootloader https://forum.fairphone.com/t/is-there-any-benefit-to-disabling-the-option-oem-unlocking-again/83703/6
+- Bootloader unlocking in IodéOS forums https://iode.tech/documentation/bootloader-relocking/
+
+
 **When I look in Settings | About phone | Build number, I see that my build is called `userdebug`. Isn't this a security problem?**
 
 Not in the opinion of this project, or of the official LineageOS project on which it is based, which also ships `userdebug` builds. If you want to find out more about why the project feels this is not a security problem, please read [this post](https://github.com/madaidans-insecurities/madaidans-insecurities.github.io/issues/1#issue-601833748) by a very experienced custom ROM developer / maintainer. If you are not convinced, then you can use [our Docker image](https://github.com/lineageos4microg/docker-lineage-cicd) to make `user` builds instead. But we don't recommend that you waste your time doing that 😉 
