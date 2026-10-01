@@ -53,7 +53,7 @@ Longer answer: The 'real-life' risks caused by an unlocked bootloader are - in o
 See the following links for more discussion on this: 
 - Why re-locking the boot loader is not a good idea <https://www.reddit.com/r/LineageOS/comments/n7yo7u/a_discussion_about_bootloader_lockingunlocking/>
 - More bootloader https://forum.fairphone.com/t/is-there-any-benefit-to-disabling-the-option-oem-unlocking-again/83703/6
-- Bootloader unlocking in IodéOS forums https://iode.tech/documentation/bootloader-relocking/
+- Bootloader unlocking in IodéOS documentation https://iode.tech/documentation/bootloader-relocking/
 
 
 **When I look in Settings | About phone | Build number, I see that my build is called `userdebug`. Isn't this a security problem?**
