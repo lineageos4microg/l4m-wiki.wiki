@@ -48,7 +48,10 @@ No.
 
 Short answer: No
 
-Longer answer: The 'real-life' risks caused by an unlocked bootloader are - in our opinion - negligible for most phone users. An unlocked bootloader makes possible so-called 'evil maid' attacks. Most users don't have any maids, evil or otherwise. These attacks are hard to do with little benefit for the typical ransomware and general hackers of the world.
+Longer answer: As the [LineageOS Wiki FAQ page](https://wiki.lineageos.org/faq) says
+> Few devices allow for it and even less work properly after that. Relocking can result in actual unusable devices, so be warned! 
+
+The 'real-life' risks caused by an unlocked bootloader are - in our opinion - negligible for most phone users. An unlocked bootloader makes possible so-called 'evil maid' attacks. Most users don't have any maids, evil or otherwise. These attacks are hard to do with little benefit for the typical ransomware and general hackers of the world.
 
 See the following links for more discussion on this: 
 - Why re-locking the boot loader is not a good idea <https://www.reddit.com/r/LineageOS/comments/n7yo7u/a_discussion_about_bootloader_lockingunlocking/>
