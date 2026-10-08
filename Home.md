@@ -27,7 +27,7 @@ The project website is at <https://lineage.microg.org/>
     <a href="https://github.com/lineageos4microg/l4m-wiki/wiki/" class=
     "button icon fa-chevron-down scrolly">Docs</a>
   </li>
-    <p>Other Downloads</p>
+    <li>Other Downloads</li>
   	<ul class="actions1">  
       <li>
       <a href="https://iode.lineage.microg.org/" class=
@@ -39,6 +39,7 @@ The project website is at <https://lineage.microg.org/>
       </li>
     </ul>
 </ul>
+
 
 _________________________
 
