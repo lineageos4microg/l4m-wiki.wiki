@@ -11,7 +11,7 @@ The project website is at <https://lineage.microg.org/>
   <p>
   <li>
     <a href="https://download.lineage.microg.org/" class=
-    "button special icon fa-download">Download</a>
+    "button special icon fa-download">LineageOS for microG Downloads</a>
   </li>
   <li>
     <a href="https://liberapay.com/microG/" class=
@@ -27,7 +27,17 @@ The project website is at <https://lineage.microg.org/>
     <a href="https://github.com/lineageos4microg/l4m-wiki/wiki/" class=
     "button icon fa-chevron-down scrolly">Docs</a>
   </li>
-  </p>
+    <p>Other Downloads</p>
+  	<ul class="actions1">  
+      <li>
+      <a href="https://iode.lineage.microg.org/" class=
+      "button special icon fa-download">Unofficial iodéOS builds</a>
+      </li>
+      <li>
+      <a href="https://vanilla.lineage.microg.org/" class=
+      "button special icon fa-download">Unofficial 'vanilla' LineageOS builds</a>
+      </li>
+    </ul>
 </ul>
 
 _________________________
