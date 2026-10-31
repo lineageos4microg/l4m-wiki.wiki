@@ -18,6 +18,12 @@ Upstream changes for these branches
 - 20.0 <https://review.lineageos.org/q/branch:lineage-20.0+status:merged>
 - 18.1 <https://review.lineageos.org/q/branch:lineage-18.1+status:merged>
 
-
+Device build targets
+- For current branches, we build for the devices in [the LineageOS build target llist](https://github.com/LineageOS/hudson/blob/main/lineage-build-targets)
+- 21.0 branch: 
+    - Officially supported by LineageOS`alphaplus,betalm,billie,flashlmdd,m5_tab,mh2lm,nx611j,onclite,racer`
+    - UNofficial devices `lilac,poplar,poplar_dsds,maple,maple_dsds`
+- 20.0 devices: `bardock,bardockpro,chef,crownlte,G,h932,lancelot,liber,merlinx,nx609j,nx651j,parker,rs988,star2lte,starlte,tissot,X00TD,xmsirius,z2_plus,zangya,zangyapro`
+-18.1 devices: `a5y17lte,a7y17lte,addison,ahannah,albus,bacon,castor,castor_windy,cedric,d800,d801,d802,d803,d850,d851,d852,d855,debx,ether,f400,flox,FP2,griffin,hannah,hlte,hltechn,hltekor,hltetmo,jactivelte,jason,jflteatt,jfltespr,jfltevzw,jfltexx,jfvelte,klte,klteactivexx,klteaio,kltechn,kltechnduo,klteduos,kltedv,kltekdi,kltekor,kugo,kuntao,lavender,lithium,ls990,m20lte,montana,obiwan,oneplus3,platina,rhannah,s3ve3gds,s3ve3gjv,s3ve3gxx,scorpio,shamu,sirius,suzu,twolip,victara,vs985,wayne,whyred,X00P,X01AD,X01BD,x2,YTX703F,YTX703L,z3,z3c,zl1,harpia`
 
 
