@@ -112,7 +112,7 @@ If builds for any devices fail during a build run, we will try the build again *
 
 #### Building branches no longer built by LineageOS
 
-The LineageOS project (LOS) make regular builds of the two branches that correspond to the two latest supported Android versions. For example, in September 2025 LOS are making regular builds of their `lineage-21.1` (Android 14) and `lineage-22.2` (Android 15). Once regular builds of the `lineage-23.0` (Android 16) branch start being made, the builds of the  `lineage-21.1` branch will stop, so that any devices that are 'stuck' on that branch will no longer receive updates. Until recently 
+The LineageOS project (LOS) make regular builds of the two branches that correspond to the two latest supported Android versions. For example, in September 2025 LOS are making regular builds of their `lineage-21.1` (Android 14) and `lineage-22.2` (Android 15). Once regular builds of the `lineage-23.0` (Android 16) branch start being made, the builds of the  `lineage-21.1` branch will stop, so that any devices that are 'stuck' on that branch will no longer receive updates.
 
 However many of the fixes in these branches are 'back-ported' to earlier branches: for example the `lineage-20.0` (Android 13) and` lineage-18.1`(Android 11) branches have both had several fixes merged ***since*** the last official LOS builds. 
 
