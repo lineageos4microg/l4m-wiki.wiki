@@ -7,7 +7,7 @@ The project is currently in a fairly stable state. The only foreseen changes are
 
 ### Before contributing, please let the project maintainers know what you are planning, to confirm that the contribution is likely to be accepted. Unsolicited Pull Requests or other changes are very unlikely to be accepted.
 
-------------------
+_____________________________
 
 The way that the LineageOS for microG project tries to work is that for every change:
 1. The need for the change is documented in an issue, which describes what needs to change, why it needs to change, and - optionally - how it needs to change. A single issue should ideally only reference a single problem: for multiple problems, please raise separate issues (unless the issues are so closely related that it doesn't make sense for fix them separately).
