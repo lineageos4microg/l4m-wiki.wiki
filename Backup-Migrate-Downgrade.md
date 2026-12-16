@@ -1,3 +1,29 @@
+Update: Wed 16 Dec 26
+
+Android Backup and Restore Tools
+-
+Tried latest version (4.1) of   [Android Backup and Restore Tools project](https://github.com/AndDiSa/android_backup_project) with  [XDA Forum thread](https://forum.xda-developers.com/t/tools-zips-scripts-android-backup-and-restore-tools-multiple-devices-platforms.4016617/). It is still the best tool I have found for backing up a device, and migrating to a different device and / or a different custom ROM. It also partially works to 'downgrade' to an earlier  Android version.
+- It now runs on MacOS (via java: `java -jar ART-V2.jar -h`). MacOS documentation is [here](https://github.com/AndDiSa/android_backup_project/tree/master/ART-V2)
+- I backed up my Daily Driver Xperia 10v `pdx235` running LineageOS for microG 24.0 `java -jar ART-V2.jar -b -a -cs -g -bd x10v-dd`. This created the subdirectory `x10v-dd/qcom_2026-12-16_CP2A.260605.016
+- I tried to restore using command `java -jar ART-V2.jar -r -a -g -bd x10v-dd/qcom_2026-12-16_CP2A.260605.016` on the following device. 
+- restored to
+  - Xperia Z3 `z3` running LineageOS for microG 18.1 (Android 12): some stuff didn't restore (Guardian, Facebook Messenger, Traveline SW Journey Planner, Android Auto, BBC Weather, Sport & Sounds, Forkgram, TP Link Tether, TFL App, Maprun 7, Second Nature, FUTO Voice Input, WhatsApp)
+  - Xperia 10v running  iode 7.9 (23.2 Android 16): restore was pretty much complete
+    - several (most) apps had all their user data, including Facebook Messenger, Thunderbird (no need to setup accounts again), Nationwide and Smile banking apps (no need to register the device), OS Maps: 
+    - Some apps kept closing until data cleared, then needed setting up: Octopus, Element X, Signal, My Phonak
+    - Some apps ran but had no data, and / or needed logging in or setting up again: DAVx5, ICSx5, Northern Rail, Guardian, Anker Power, Garmin Connect, QOwnNotes, NextCloud Dev,
+  - Xperia 10 iii running LineageOS for microG 23.2 GSI: restore failed, because`adb root` does not work (even though rooted debuggung is enabled in Developer settings).
+- As well as the app and data files a file `installers.txt` was created on the laptop lists the installer for each package, e.g.
+```
+package:com.ringapp  installer=com.aurora.store
+package:com.sonyericsson.digitalclockwidget2  installer=com.aurora.store
+package:com.murena.maps  installer=dev.imranr.obtainium.fdroid
+package:app.comaps.fdroid  installer=org.fdroid.fdroid
+package:com.beemdevelopment.aegis  installer=org.fdroid.fdroid.privileged
+package:at.bitfire.icsdroid  installer=com.stevesoltys.seedvault
+```
+------------------------
+
 Page updated Tue 27 Jan 26
 
 > What is the recommended downgrade strategy without loosing data, downgrade by adb to previous version or copying the release to the phone and using the lineageos updater app?
